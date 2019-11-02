@@ -1,4 +1,4 @@
-## Inputs (up to 32 with 2 multiplexers)
+## Inputs 
 1. Pushbutton: Record
 2. Pushbutton: Play
 3. Pushbutton: Stop
@@ -32,14 +32,14 @@
 6. Tape Machine: Rewind Switch
 
 ## Arduino Digital Pin Assignments (up to 14 with Uno)
-1. D0 INPUT: Multiplexer 1 A
-2. D1 INPUT: Multiplexer 1 B
-3. D2 INPUT: Multiplexer 1 C
-4. D3 INPUT: Multiplexer 1 D
-5. D4 INPUT: Multiplexer 2 A
-6. D5 INPUT: Multiplexer 3 B
-7. D6 INPUT: Multiplexer 4 C
-8. D7 INPUT: Multiplexer 5 D
+1. D0 OUTPUT: Multiplexer 1 A
+2. D1 OUTPUT: Multiplexer 1 B
+3. D2 OUTPUT: Multiplexer 1 C
+4. D3 OUTPUT: Multiplexer 1 D
+5. D4 OUTPUT: Multiplexer 2 A
+6. D5 OUTPUT: Multiplexer 3 B
+7. D6 OUTPUT: Multiplexer 4 C
+8. D7 OUTPUT: Multiplexer 5 D
 9. D8 OUTPUT: Record Switch
 10. D9 OUTPUT: Play Switch
 11. D10 OUTPUT: Stop Switch
