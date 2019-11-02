@@ -1,4 +1,4 @@
-## Inputs (up to 32)
+## Inputs (up to 32 with 2 multiplexers)
 1. Pushbutton: Record
 2. Pushbutton: Play
 3. Pushbutton: Stop
