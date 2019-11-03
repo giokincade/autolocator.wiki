@@ -40,20 +40,21 @@
 3. D2 OUTPUT: Multiplexer 1 C
 4. D3 OUTPUT: Multiplexer 1 D
 5. D4 OUTPUT: Multiplexer 2 A
-6. D5 OUTPUT: Multiplexer 3 B
-7. D6 OUTPUT: Multiplexer 4 C
-8. D7 OUTPUT: Multiplexer 5 D
+6. D5 OUTPUT: Multiplexer 2 B
+7. D6 OUTPUT: Multiplexer 2 C
+8. D7 OUTPUT: Multiplexer 2 D
 9. D8 OUTPUT: Record Switch
 10. D9 OUTPUT: Play Switch
 11. D10 OUTPUT: Stop Switch
 12. D11 OUTPUT: Fast Forward Switch
 13. D12 OUTPUT: Rewind Switch
+14. D13 OUTPUT: Motor Switch
 
 ## Arduino Analog Pin Assignments (up to 6 with Uno)
 1. A0 INPUT: Multiplexer 1 COM
 2. A1 INPUT: Multiplexer 2 COM
-3. LCD analog as digital?
-4. LCD analog as digital?
+3. A2 OUTPUT: Motor direction (digital)
+4. A3 OUTPUT: Motor speed (voltage should be amped in another circuit)
 5. LCD analog as digital?
 6. LCD analog as digital?
 
