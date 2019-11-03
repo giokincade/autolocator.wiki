@@ -4,7 +4,7 @@ Welcome to the autolocator wiki! Why don't we start with my bullshit little draw
 
 Also, I'm gonna include here all the pinout data that we have. I mean, some of it has to be correct, right?
 
-![](https://mw-general-storage.s3.amazonaws.com/autolocator/mtr-pinout.jpg)
+![](https://mw-general-storage.s3.amazonaws.com/autolocator/mtr-pinout-smaller.jpg)
 
 ![](https://mw-general-storage.s3.amazonaws.com/autolocator/mtr-pinout-2.png)
 
