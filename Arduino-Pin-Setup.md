@@ -30,6 +30,9 @@
 4. Tape Machine: Stop Switch
 5. Tape Machine: Fast Forward Switch
 6. Tape Machine: Rewind Switch
+7. Tape Machine: Motor Enable
+8. Tape Machine: Motor Direction
+9. Tape Machine: Motor Speed 0-10V
 
 ## Arduino Digital Pin Assignments (up to 14 with Uno)
 1. D0 OUTPUT: Multiplexer 1 A
