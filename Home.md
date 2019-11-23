@@ -25,3 +25,7 @@ So this is the pinout of the Honda 25L "EXT CLOCK" connector on the tape  machin
 
 ![](https://mw-general-storage.s3.amazonaws.com/autolocator/honda-pin-out.jpeg)
 
+![](https://mw-general-storage.s3.amazonaws.com/autolocator/honda-real.jpg)
+
+You cant see the little number in the pic, but i labelled 1-9 so we can compare with diagram.
+
