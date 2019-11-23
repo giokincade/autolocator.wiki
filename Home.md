@@ -19,3 +19,9 @@ Also, I'm gonna include here all the pinout data that we have. I mean, some of i
 
 ![](https://mw-general-storage.s3.amazonaws.com/autolocator/page-20.png)
 
+===================
+
+So this is the pinout of the Honda 25L "EXT CLOCK" connector on the tape  machine itself. The one we're interested in is 25 core.
+
+![](https://mw-general-storage.s3.amazonaws.com/autolocator/honda-pin-out.jpeg)
+
