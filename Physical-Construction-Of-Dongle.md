@@ -12,7 +12,7 @@ We're ready for the physical construction of the dongle that will plug into the 
 
 So inside the box will be the Espruino Wifi 30mm x 23mm (1.2 x 0.9 inch). [Read the full specs here.](https://www.espruino.com/WiFi)
 
-![](https://mw-general-storage.s3.amazonaws.com/espruin0-wifi.jpg)
+![](https://mw-general-storage.s3.amazonaws.com/autolocator/espruin0-wifi.jpg)
 
 And there's also little "chiclet" proto-board that contains the 24V => 5V regulator and the transistor switcher for the tach input. NOTE: The 5V supply from the transistor MUST BE SUPPLIED FROM ESPRUINO. Like, it can not be supplied by the 5V coming of regulator, otherwise, we can NOT debug using USB. Which is a problem. So the idea is to power the Espruino from the Otari or USB, and then to power the transistor tach-switching circuit from the Espruino. 
 
@@ -20,11 +20,11 @@ For this version, we will use hook up plugs and won't solder directly to Espruin
 
 Here is the pinout FROM the EXT CLOCK Honda connector. The 5V is wrong-- it's actually 24V. I won't know why they say its not. 
 
-![](https://mw-general-storage.s3.amazonaws.com/ext-clock-connector.jpg)
+![](https://mw-general-storage.s3.amazonaws.com/autolocator/ext-clock-connector.jpg)
 
 The way we did the hookup with the Arduino was as follows. It may not be exactly the same, which is why we're not soldering to the Espruino. But it should be similar. The important part is that the tach pulse and possibly tach direction be available on the interrupt pins.
 
-![](https://mw-general-storage.s3.amazonaws.com/espruino-pins.jpg)
+![](https://mw-general-storage.s3.amazonaws.com/autolocator/espruino-pins.jpg)
 
 
 
