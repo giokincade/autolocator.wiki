@@ -36,5 +36,9 @@ For reference, [the box](https://www.allelectronics.com/item/1591-msbk/black-pla
 
 ![](https://mw-general-storage.s3.amazonaws.com/autolocator/box.jpg)
 
+--------------------
 
+NOTE FOR YOUR BOY JIMTRONIX:
+
+When you solder the Honda to the little plugs, it would be great for you to label the plug side with the pin number of the Honda connector. You might need a really little paint pen or something but otherwise, it's gonna be a bitch to figure out which is which. If you do it while you're soldering it will be way easier. Also, maybe you have a better idea about how to keep track but we def should.
 
