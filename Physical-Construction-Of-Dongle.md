@@ -1,4 +1,8 @@
-We're ready for the physical construction of the dongle that will plug into the "EXT CLOCK" input of the MTR90mk2. It uses a Honda 25L connector. This is what the back of the machine and the connector look like:
+We're ready for the physical construction of the dongle that will plug into the "EXT CLOCK" input of the MTR90mk2. It uses a Honda 25L connector. For now, we're not using the SD card and don't need the lights. (Maybe we use a clear case for production or something.) But the basic idea is something like this:
+
+![](https://mw-general-storage.s3.amazonaws.com/autolocator/dongle-sketch.jpg)
+
+This is what the back of the machine and the connector look like:
 
 ![](https://mw-general-storage.s3.amazonaws.com/autolocator/ext-clock/1.jpg)
 
@@ -26,6 +30,11 @@ The way we did the hookup with the Arduino was as follows. It may not be exactly
 
 ![](https://mw-general-storage.s3.amazonaws.com/autolocator/espruino-pins.jpg)
 
+===========
+
+For reference, [the box](https://www.allelectronics.com/item/1591-msbk/black-plastic-case-3.3-x-2.2-x-1.04/1.html) we are using is 3.3" X 2.2" X 1.04", so it should fit fine in the Otari if the plug is in the center of the spine, as per initial sketch.  
+
+![](https://mw-general-storage.s3.amazonaws.com/autolocator/box.jpg)
 
 
 
