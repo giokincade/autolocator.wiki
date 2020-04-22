@@ -18,7 +18,7 @@ So inside the box will be the Espruino Wifi 30mm x 23mm (1.2 x 0.9 inch). [Read 
 
 ![](https://mw-general-storage.s3.amazonaws.com/autolocator/espruin0-wifi.jpg)
 
-And there's also little "chiclet" proto-board that contains the 24V => 5V regulator and the transistor switcher for the tach input. NOTE: The 5V supply for the transistor MUST BE SUPPLIED FROM ESPRUINO. Like, it can not be supplied by the 5V coming of regulator, otherwise, we can NOT debug using USB. Which is a problem. So the idea is to power the Espruino from the Otari or USB, and then to power the transistor tach-switching circuit from the Espruino. 
+And there's also little "chiclet" proto-board that contains the 24V => 5V regulator and the transistor switcher for the tach input. NOTE: The 5V supply for the transistor MUST BE SUPPLIED FROM ESPRUINO. Like, it can not be supplied by the 5V coming off the regulator, otherwise, we can NOT debug using USB. Which is a problem. So the idea is to power the Espruino from the Otari or USB, and then to power the transistor tach-switching circuit from the Espruino. 
 
 For this version, we will use hook up plugs and won't solder directly to Espruino, because we are probably going to fuck up. Also, given that it's not going to move, like ever at all, the flexibility is way more important than stability. Which doesn't matter. 
 
